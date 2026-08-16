@@ -1,0 +1,261 @@
+          * {
+              box-sizing: border-box;
+              margin: 0;
+              padding: 0;
+              scroll-behavior: smooth;
+          }
+          
+          header {
+              height: 100vh;
+              background-image: url(../Makanak-NewAlbum-WS.jpg);
+              background-size: cover;
+              background-position: center center;
+              background-repeat: no-repeat;
+              position: relative;
+          }
+          
+          nav {
+              background-color: rgba(0, 0, 0, .6);
+              width: 100%;
+              position: fixed;
+          }
+          
+          ul {
+              display: flex;
+              font-size: 20px;
+              list-style: none;
+              height: 30px;
+          }
+          
+          ul a {
+              text-decoration: none;
+              color: white;
+          }
+          
+          a:hover {
+              color: red;
+          }
+          
+          ul li {
+              margin: 0px 15px;
+              color: white
+          }
+          
+          html::-webkit-scrollbar {
+              width: 8px;
+          }
+          
+          html::-webkit-scrollbar-track {
+              background: black;
+              box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+          }
+          
+          html::-webkit-scrollbar-thumb {
+              background: rgb(83, 65, 15);
+              border: 3px solid beige;
+              border-radius: 5px;
+          }
+          
+          .heading {
+              text-align: center;
+              position: absolute;
+              top: 40%;
+              left: 10%;
+              font-size: 20px;
+              color: white;
+          }
+          /* .fa-solid fa-music {
+      top: 48%;
+      left: 18%;
+      font-size: 20px;
+  } */
+          
+          .butt1 {
+              width: 150px;
+              height: 30px;
+              font-size: 25px;
+              background-color: rgb(63, 52, 13);
+              position: absolute;
+              top: 62%;
+              left: 8%;
+              /* border: 2px solid rgb(63, 52, 13); */
+              border-radius: 3px;
+              text-align: center;
+          }
+          
+          .butt1:hover {
+              background-color: #fff;
+          }
+          
+          .butt1:hover a {
+              color: black;
+          }
+          
+          .butt1 a {
+              text-decoration: none;
+              color: white;
+          }
+          
+          .butt2 {
+              width: 150px;
+              height: 30px;
+              font-size: 23px;
+              /* padding: 0px 1px; */
+              background-color: transparent;
+              font-weight: bold;
+              position: absolute;
+              top: 62%;
+              left: 18%;
+              border: 2px solid rgb(63, 52, 13);
+              border-radius: 3px;
+          }
+          
+          .butt2 a {
+              text-decoration: none;
+              color: rgb(63, 52, 13);
+              color: #fff;
+          }
+          
+          .butt2:hover {
+              border: 2px solid rgb(183, 2, 2);
+          }
+          
+          .butt2:hover a {
+              color: #fff;
+          }
+          /* HTML: <div class="loader"></div> */
+          
+          .loader {
+              width: 50px;
+              aspect-ratio: 1;
+              border-radius: 50%;
+              background: radial-gradient(farthest-side, #f03355 95%, #0000) 50% 1px/12px 12px no-repeat, radial-gradient(farthest-side, #0000 calc(100% - 14px), #533131 0);
+              animation: l9 2s infinite linear;
+              position: absolute;
+              top: 68%;
+              left: 16%;
+          }
+          
+          @keyframes l9 {
+              to {
+                  transform: rotate(1turn)
+              }
+          }
+          
+          h1 {
+              font-family: "Boldonse", system-ui;
+          }
+          
+          h2 {
+              font-family: "Roboto", sans-serif;
+          }
+          
+          article {
+              height: 80vh;
+              /* background-color: aquamarine; */
+          }
+          
+          .info {
+              width: 50%;
+              display: flex;
+          }
+          
+          .info img {
+              width: 700px;
+              height: 700px;
+              margin-left: 150px;
+              margin-top: 30px;
+              box-shadow: 0px -1px 52px -3px rgba(239, 70, 70, 0.55);
+          }
+          
+          .infor p {
+              margin-top: 35px;
+              margin-left: 10px;
+              text-align: center;
+              width: 500px;
+              /* height: 700px; */
+          }
+          
+          section {
+              height: 100vh;
+              background-color: rgba(247, 247, 247, 0.741);
+              overflow: auto;
+          }
+          
+          .images {
+              width: calc(250%/3);
+              text-align: center;
+              /* background-color: #f03355; */
+              display: flex;
+              /* padding: 20px;
+      margin: 15px; */
+              /* justify-content: center;
+      align-items: center; */
+              margin: 50px auto;
+          }
+          
+          .images p {
+              font-family: "Playwrite DE SAS Guides", cursive;
+          }
+          
+          .images img {
+              width: 100%;
+              height: 450px;
+              padding: 15px;
+              box-shadow: -1px 53px 39px -20px rgba(48, 78, 224, 0.55);
+          }
+          
+          footer {
+              height: 20vh;
+              background-color: rgb(36, 30, 7);
+          }
+          
+          .links a {
+              text-decoration: none;
+              color: white;
+          }
+          
+          #link {
+              display: block;
+              font-size: 30px;
+          }
+          
+          .foot {
+              display: flex;
+              justify-content: space-between;
+          }
+          
+          .desc {
+              color: white;
+              font-size: 30px;
+          }
+          
+          @media screen and (max-width: 1200px) {
+              .images {
+                  width: 25%;
+              }
+          }
+          
+          @media screen and (max-width: 1199px) and (min-width: 992px) {
+              .images {
+                  width: 25%;
+              }
+          }
+          
+          @media screen and (max-width: 991px) and (min-width: 768px) {
+              .images {
+                  width: 50%;
+              }
+          }
+          
+          @media screen and (max-width: 767px) and (min-width: 600px) {
+              .images {
+                  width: 100%;
+              }
+          }
+          
+          @media screen and (max-width: 599px) {
+              .images {
+                  width: 100%;
+              }
+          }
